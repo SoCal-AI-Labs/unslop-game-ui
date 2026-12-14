@@ -1,3 +1,6 @@
 .work/
 node_modules/
 
+codex-run.log
+PROMPT_RUN126.md
+Reports/
