@@ -1,4 +1,4 @@
-# unslop-ui
+# unslop-game-ui
 
 Six engine-agnostic skills for improving AI-generated game and app interfaces. Start with a screenshot, find the controls that look interchangeable, and give them a visual language that fits your project. Each skill includes a workflow, a checklist and prompts you can copy.
 

@@ -98,7 +98,7 @@ async function compare(page) {
     </style><main>
       <section><header>BEFORE: stock AI UI</header><img src="${left}"></section>
       <section><header>AFTER: custom art + skills</header><img src="${right}"></section>
-    </main>${hero ? '<footer>unslop-ui by @cryptowolf</footer>' : ''}`)
+    </main>${hero ? '<footer>unslop-game-ui by @cryptowolf</footer>' : ''}`)
     await page.evaluate(() => Promise.all([...document.images].map(img => img.decode())))
     await page.screenshot({ path: join(dir, hero ? 'before-after.png' : 'compare-' + screen + '.png') })
   }

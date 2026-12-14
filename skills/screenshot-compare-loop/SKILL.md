@@ -32,7 +32,7 @@ state and a single question the screenshots can answer. Keep the original captur
 4. Save a full-resolution lossless original. Give it a stable name like
    `before-hud.png`. Keep timestamps and the selection rationale in notes.
 5. For browser projects, see `tools/capture.mjs` and `tools/README.md` in
-   the unslop-ui repository. Replace the navigation and readiness checks for
+   the unslop-game-ui repository. Replace the navigation and readiness checks for
    your app. For native builds use the platform capture facility at the same scale.
 
 ## 3. Compare, change and retest
